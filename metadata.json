@@ -1,0 +1,6 @@
+{
+  "name": "Petraa",
+  "description": "Petraa is a premium, mobile-first dating application featuring secure registration, tinder-style swiping, mutual matching, AI-powered interactive chat, and an administrative moderation panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
